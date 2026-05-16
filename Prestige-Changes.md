@@ -1,4 +1,4 @@
-## Prestige Changes
+## Prestige
 
 Prestige now integrates directly with the archetype system. Rather than a flat cap, prestige pushes your archetype caps upward based on how strong a given attribute already is in your archetype.
 
@@ -13,18 +13,18 @@ This means prestige rewards your player's strengths. If your archetype has elite
 
 **Prestige levels:**
 
-| Level | Start Attributes | Max Badge Tier | Longevity Bonus |
-|-------|------------------|----------------|-----------------|
-| 0 | 60 | Gold (3) | — |
-| 1 | 70 | Hall of Fame (4) | +5 |
-| 2 | 80 | Legend (5) | +5 |
+| Level | Start Attrs | Attr Cap | Start Badges | Max Badge Tier | Longevity Bonus |
+|-------|-------------|----------|--------------|----------------|-----------------|
+| 0 | 60 | 90 | 0 | Gold (3) | — |
+| 1 | 70 | 99 | 1 | Hall of Fame (4) | +5 |
+| 2 | 80 | 110 | 2 | Legend (5) | +5 |
 
 **How you unlock prestige:**
-> Prestige is no longer based on credits earned. It is now available once every attribute and badge on your player is fully maxed out.
+> Prestige is no longer based on credits earned. It is available once every attribute and badge is fully maxed out.
 
-Every attribute and badge must be at its effective cap — meaning the cap your archetype assigned, adjusted for your current prestige level — before the option becomes available. The prestige page shows a live progress tracker listing exactly which attributes and badges still need to be upgraded, so you always know what's left.
+Every attribute and badge must be at its effective cap — the cap your archetype assigned, adjusted for your current prestige level — before the option becomes available. Badges your archetype doesn't assign (shown as N/A on the prestige page) do not count toward this requirement. The prestige page shows a live progress tracker listing exactly what still needs to be upgraded.
 
-Once you prestige, all attributes reset to the new starting value and all badges reset to the new starting badge level. The higher starting values at Prestige 1 and 2 mean you rebuild faster each time.
+Once you prestige, all upgradeable attributes reset to the new starting value and all badges reset to the new starting badge level. Athleticism and Durability attributes are not reset. The higher starting values at Prestige 1 and 2 mean you rebuild faster each time.
 
 **How badges and prestige interact:**
 Your archetype sets a cap on each individual badge. Prestige sets the highest badge tier you can access globally. Your effective badge cap is whichever of those two is lower.
