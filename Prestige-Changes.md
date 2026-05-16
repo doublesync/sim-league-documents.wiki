@@ -13,12 +13,22 @@ This means prestige rewards your player's strengths. If your archetype has elite
 
 **Prestige levels:**
 
-| Level | Cost | Starting Attributes | Max Badge Level | Longevity Bonus |
-|-------|------|---------------------|-----------------|-----------------|
-| 0 | — | 60 | Bronze/Silver/Gold (3) | — |
-| 1 | 30,000 credits | 70 | Hall of Fame (4) | +5 |
-| 2 | 60,000 credits | 80 | Legend (5) | +5 |
+| Level | Start Attributes | Max Badge Tier | Longevity Bonus |
+|-------|------------------|----------------|-----------------|
+| 0 | 60 | Gold (3) | — |
+| 1 | 70 | Hall of Fame (4) | +5 |
+| 2 | 80 | Legend (5) | +5 |
 
-Hall of Fame and Legend badge tiers are prestige-gated. A Prestige 0 player cannot upgrade any badge past Gold (level 3), regardless of their archetype's badge caps.
+**How you unlock prestige:**
+> Prestige is no longer based on credits earned. It is now available once every attribute and badge on your player is fully maxed out.
+
+Every attribute and badge must be at its effective cap — meaning the cap your archetype assigned, adjusted for your current prestige level — before the option becomes available. The prestige page shows a live progress tracker listing exactly which attributes and badges still need to be upgraded, so you always know what's left.
+
+Once you prestige, all attributes reset to the new starting value and all badges reset to the new starting badge level. The higher starting values at Prestige 1 and 2 mean you rebuild faster each time.
+
+**How badges and prestige interact:**
+Your archetype sets a cap on each individual badge. Prestige sets the highest badge tier you can access globally. Your effective badge cap is whichever of those two is lower.
+
+For example: if your archetype gives a badge a cap of 5 (Legend), you still cannot upgrade it past Gold at Prestige 0. You need Prestige 1 to access Hall of Fame, and Prestige 2 to reach Legend. Conversely, if your archetype caps a badge at 3, prestiging will never raise that badge higher — the archetype ceiling is the hard limit.
 
 The global attribute cap remains **110** — prestige bonuses and cap breakers together cannot push any attribute above that.
